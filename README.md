@@ -8,14 +8,14 @@ int main()
    int n,start;
    int adj[20][20];
    int visited[20]={0};
-   int q[MAX];
+   int q[20];
 
    int front=-1,rear=-1;
    cout<<"enter no of vertices";
    cin>>n;
    cout<<"enter adjacency matrix\n";
    for(int i=0;i<n;i++)
-     for(int j=0;j<n;J++)
+     for(int j=0;j<n;j++)
         cin>>adj[i][j];
    cout<<"enter starting vertex";
    cin>>start;
@@ -28,7 +28,7 @@ int main()
    cout<<"BFS traversal";
     while(front!=-1 && front<=rear)
     {
-       int node q[front++];
+       int node=q[front++];
        if(front>rear)
        front=rear=-1;
        cout<<node<<" ";
